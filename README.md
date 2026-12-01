@@ -20,7 +20,7 @@ Même modèle que les autres apps de la famille (La Remise, Le Coup de main) :
 |---|---|---|
 | App | `app/`, Worker Cloudflare « laccord-app » (`wrangler.app.jsonc`), `app.laccord.ai` | page d’attente seulement, pas publiée |
 | Site | `site/`, Worker Cloudflare « laccord-site » (`wrangler.site.jsonc`), `laccord.ai` et `www.laccord.ai` | à faire, gabarit commun des sites |
-| Base de données | Supabase « L’Accord » (Canada) | à créer (10 $ US/mois, accord de Francois requis) |
+| Base de données | Supabase « L’Accord » (`lbrfsyhcypjguvmsiuzy`, Canada, 10 $ US/mois) | créée, vide; réglages publics dans `app/config.js` |
 | Comptes | Supabase « HoldingAI Compte », via `app/holdingai.js` | à inscrire; fichier identique dans toutes les apps |
 | Fichiers (PDF, photos) | à décider (Supabase Storage ou Cloudflare R2) | à faire |
 | Pages légales | `site/confidentialite.html`, `site/conditions.html` | à fabriquer avec l’outil commun |
@@ -34,7 +34,7 @@ npx http-server app -p 5182 -c-1
 ## Mise en ligne
 
 1. ~~Acheter le domaine `laccord.ai`~~ : fait par Francois dans Cloudflare (1er décembre 2026).
-2. Créer le projet Supabase « L’Accord » (Canada, 10 $ US/mois, accord de Francois).
+2. ~~Créer le projet Supabase « L’Accord »~~ : fait (`lbrfsyhcypjguvmsiuzy`, Canada, 10 $ US/mois, 1er décembre 2026).
 3. Inscrire l’app dans le compte commun (client OAuth, rangée `laccord` dans la table `apps`), puis Third-Party Auth > Custom OIDC.
 4. Bâtir le site et l’app, puis publier.
 
