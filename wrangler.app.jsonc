@@ -1,0 +1,8 @@
+// L'app de L'Accord : fichiers du dossier app/, servis tels quels.
+// Publication à la main : npx wrangler deploy -c wrangler.app.jsonc
+// Domaine pas encore choisi : ajouter la route « app.<domaine> » ici une fois le domaine dans Cloudflare.
+{
+  "name": "laccord-app",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./app", "not_found_handling": "single-page-application" }
+}

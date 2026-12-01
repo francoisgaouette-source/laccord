@@ -1,0 +1,46 @@
+# L’Accord
+
+Signer ou faire signer un document, demander une approbation rapide et garder une copie de la réponse. Une app de L’Établi, faite pour le téléphone. Le destinataire répond sans créer de compte.
+
+- Brief produit : [`docs/brief-produit.md`](docs/brief-produit.md)
+- Analyse des concurrents (1er décembre 2026) : [doc « L’Accord — Analyse concurrentielle »](https://claude.ai/artifact/3yd7VkVoay8obxNdHmtFxk), résumée dans [`docs/etabli/concurrence.md`](docs/etabli/concurrence.md)
+
+## Ce que fera l’app (première version)
+
+- **Signature de PDF** : téléverser un PDF, ajouter les signataires, placer les champs (signature, initiales, date), envoyer un lien à chacun par courriel ou texto, suivre et relancer, envoyer une nouvelle version, remettre la copie finale et le journal de signature.
+- **Approbation rapide** : une proposition avec photos, pièces jointes, prix et délai; le destinataire accepte, refuse ou demande une modification. Échéance, relance et retrait d’une demande ouverte.
+- **Avenant** : un extra ou un avenant reste rattaché au contrat d’origine sans annuler la signature déjà obtenue.
+- **Première intégration** : Le Coup de main (le chantier affiche le statut, la réponse et le PDF signé).
+
+## Comment ce sera bâti
+
+Même modèle que les autres apps de la famille (La Remise, Le Coup de main) :
+
+| Morceau | Où | État |
+|---|---|---|
+| App | `app/`, Worker Cloudflare (`wrangler.app.jsonc`) | page d’attente seulement |
+| Site | `site/`, Worker Cloudflare (`wrangler.site.jsonc`) | à faire, gabarit commun des sites |
+| Base de données | Supabase « L’Accord » (Canada) | à créer (10 $ US/mois, accord de Francois requis) |
+| Comptes | Supabase « HoldingAI Compte », via `app/holdingai.js` | à inscrire; fichier identique dans toutes les apps |
+| Fichiers (PDF, photos) | à décider (Supabase Storage ou Cloudflare R2) | à faire |
+| Pages légales | `site/confidentialite.html`, `site/conditions.html` | à fabriquer avec l’outil commun |
+
+## Essayer sur l’ordinateur
+
+```
+npx http-server app -p 5182 -c-1
+```
+
+## Mise en ligne
+
+1. Choisir et acheter le domaine (décision de Francois).
+2. Créer le projet Supabase « L’Accord » (Canada, 10 $ US/mois, accord de Francois).
+3. Inscrire l’app dans le compte commun (client OAuth, rangée `laccord` dans la table `apps`), puis Third-Party Auth > Custom OIDC.
+4. Bâtir le site et l’app, puis publier.
+
+## À faire
+
+- Décisions de Francois : domaine, personnage, prix, faire valider la valeur légale des signatures et du journal par un juriste.
+- Valider auprès d’entrepreneurs la vedette du lancement : l’approbation rapide d’un extra (voir l’analyse des concurrents).
+- Confirmer les noms d’apps du brief : « L’Échange » y sert aux prêts d’objets, alors que les prêts sont dans **La Remise** (L’Échange = soirées de sport de raquette); « On s’arrange » n’est pas dans la liste officielle des apps.
+- Concevoir la base : demandes, versions de documents (avec empreinte), destinataires et leurs liens, réponses, journal en ajout seulement.
