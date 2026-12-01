@@ -1,6 +1,6 @@
 # L’Accord (laccord.ai)
 
-Signer ou faire signer un document, demander une approbation rapide et garder une copie de la réponse. Une app de L’Établi, faite pour le téléphone. Le destinataire répond sans créer de compte.
+Signer ou faire signer un document, demander une approbation rapide et garder une copie de la réponse. Une app de L’Établi ; personnage : **Martin**. Faite pour le téléphone. Le destinataire répond sans créer de compte.
 
 - Brief produit : [`docs/brief-produit.md`](docs/brief-produit.md)
 - Analyse des concurrents (1er décembre 2026) : [doc « L’Accord — Analyse concurrentielle »](https://claude.ai/artifact/3yd7VkVoay8obxNdHmtFxk), résumée dans [`docs/etabli/concurrence.md`](docs/etabli/concurrence.md)
@@ -40,7 +40,7 @@ npx http-server app -p 5182 -c-1
 
 ## À faire
 
-- Décisions de Francois : personnage, prix, faire valider la valeur légale des signatures et du journal par un juriste.
+- Décisions de Francois : prix, ton de Martin (tutoie ou vouvoie, rôle en une phrase), faire valider la valeur légale des signatures et du journal par un juriste.
 - Valider auprès d’entrepreneurs la vedette du lancement : l’approbation rapide d’un extra (voir l’analyse des concurrents).
 - Confirmer les noms d’apps du brief : « L’Échange » y sert aux prêts d’objets, alors que les prêts sont dans **La Remise** (L’Échange = soirées de sport de raquette); « On s’arrange » n’est pas dans la liste officielle des apps.
 - Concevoir la base : demandes, versions de documents (avec empreinte), destinataires et leurs liens, réponses, journal en ajout seulement.

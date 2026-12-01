@@ -1,6 +1,6 @@
 # L’Accord — consignes pour Claude Code
 
-L’Accord : signer ou faire signer un document, demander une approbation rapide (accepter, refuser, demander une modification) et garder une copie de la réponse. Le destinataire répond depuis son téléphone, sans créer de compte. Les autres apps de L’Établi y envoient leurs demandes (Le Coup de main en premier). Le brief est dans `docs/brief-produit.md`.
+L’Accord : signer ou faire signer un document, demander une approbation rapide (accepter, refuser, demander une modification) et garder une copie de la réponse. Le destinataire répond depuis son téléphone, sans créer de compte. Les autres apps de L’Établi y envoient leurs demandes (Le Coup de main en premier). Personnage : **Martin** (portrait dans `app/img/martin.webp` et `app/img/martin-640.webp`; original dans `docs/martin-original.webp`; à copier dans `site/img/` avec le site). Le brief est dans `docs/brief-produit.md`.
 
 Lis le README avant tout changement important.
 
@@ -24,7 +24,7 @@ Lis le README avant tout changement important.
 ## Avec qui tu travailles
 
 - Francois, le propriétaire. Il n’est pas développeur : réponds-lui en français, en mots simples, avec le résultat d’abord et sans jargon inutile.
-- Les décisions d’affaires sont les siennes : prix, personnage, textes légaux, dépenses.
+- Les décisions d’affaires sont les siennes : prix, textes légaux, dépenses.
 - Avant toute action difficile à défaire (base de données en production, tables du compte, DNS, suppression), explique ce que tu vas faire et attends son accord.
 
 ## Famille d’apps : L’Établi
