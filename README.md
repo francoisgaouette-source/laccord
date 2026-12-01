@@ -1,4 +1,4 @@
-# L’Accord
+# L’Accord (laccord.ai)
 
 Signer ou faire signer un document, demander une approbation rapide et garder une copie de la réponse. Une app de L’Établi, faite pour le téléphone. Le destinataire répond sans créer de compte.
 
@@ -18,8 +18,8 @@ Même modèle que les autres apps de la famille (La Remise, Le Coup de main) :
 
 | Morceau | Où | État |
 |---|---|---|
-| App | `app/`, Worker Cloudflare (`wrangler.app.jsonc`) | page d’attente seulement |
-| Site | `site/`, Worker Cloudflare (`wrangler.site.jsonc`) | à faire, gabarit commun des sites |
+| App | `app/`, Worker Cloudflare « laccord-app » (`wrangler.app.jsonc`), `app.laccord.ai` | page d’attente seulement, pas publiée |
+| Site | `site/`, Worker Cloudflare « laccord-site » (`wrangler.site.jsonc`), `laccord.ai` et `www.laccord.ai` | à faire, gabarit commun des sites |
 | Base de données | Supabase « L’Accord » (Canada) | à créer (10 $ US/mois, accord de Francois requis) |
 | Comptes | Supabase « HoldingAI Compte », via `app/holdingai.js` | à inscrire; fichier identique dans toutes les apps |
 | Fichiers (PDF, photos) | à décider (Supabase Storage ou Cloudflare R2) | à faire |
@@ -33,14 +33,14 @@ npx http-server app -p 5182 -c-1
 
 ## Mise en ligne
 
-1. Choisir et acheter le domaine (décision de Francois).
+1. ~~Acheter le domaine `laccord.ai`~~ : fait par Francois dans Cloudflare (1er décembre 2026).
 2. Créer le projet Supabase « L’Accord » (Canada, 10 $ US/mois, accord de Francois).
 3. Inscrire l’app dans le compte commun (client OAuth, rangée `laccord` dans la table `apps`), puis Third-Party Auth > Custom OIDC.
 4. Bâtir le site et l’app, puis publier.
 
 ## À faire
 
-- Décisions de Francois : domaine, personnage, prix, faire valider la valeur légale des signatures et du journal par un juriste.
+- Décisions de Francois : personnage, prix, faire valider la valeur légale des signatures et du journal par un juriste.
 - Valider auprès d’entrepreneurs la vedette du lancement : l’approbation rapide d’un extra (voir l’analyse des concurrents).
 - Confirmer les noms d’apps du brief : « L’Échange » y sert aux prêts d’objets, alors que les prêts sont dans **La Remise** (L’Échange = soirées de sport de raquette); « On s’arrange » n’est pas dans la liste officielle des apps.
 - Concevoir la base : demandes, versions de documents (avec empreinte), destinataires et leurs liens, réponses, journal en ajout seulement.

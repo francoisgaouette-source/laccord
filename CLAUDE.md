@@ -6,9 +6,9 @@ Lis le README avant tout changement important.
 
 ## Particularités de ce dépôt
 
-- **État : projet tout juste créé (1er décembre 2026).** Pas encore de domaine, de projet Supabase, de client OAuth ni de site. Voir « Mise en ligne » et « À faire » dans le README.
+- **État : projet tout juste créé (1er décembre 2026).** Domaine `laccord.ai` acheté dans Cloudflare (site à `laccord.ai`, app à `app.laccord.ai`). Pas encore de projet Supabase, de client OAuth ni de site. Voir « Mise en ligne » et « À faire » dans le README.
 - **L’app** est dans `app/` (app web pour le téléphone, sans compilation). Essai sur l’ordinateur : `npx http-server app -p 5182 -c-1`.
-- **Le site** ira dans `site/` (gabarit commun des sites de L’Établi), une fois le domaine choisi.
+- **Le site** (laccord.ai) ira dans `site/` (gabarit commun des sites de L’Établi). **L’app** se publiera à `app.laccord.ai` : `npx wrangler deploy -c wrangler.app.jsonc` (seulement avec l’accord de Francois).
 - **Base de données** : structure à venir dans `supabase/schema.sql`; garde ce fichier à jour quand tu changes la base.
 - **Pages légales** : à fabriquer avec l’outil commun (`C:\Users\franc\code\epicerie\holdingai\outils\pages-legales.js`) à partir de `pages-legales.json`, comme les autres apps.
 - **Règles lues par les compétences « L’Établi »** : `docs/etabli/`. Les tenir à jour quand une décision change.
@@ -24,7 +24,7 @@ Lis le README avant tout changement important.
 ## Avec qui tu travailles
 
 - Francois, le propriétaire. Il n’est pas développeur : réponds-lui en français, en mots simples, avec le résultat d’abord et sans jargon inutile.
-- Les décisions d’affaires sont les siennes : prix, nom de domaine, personnage, textes légaux, dépenses (dont un nouveau projet Supabase).
+- Les décisions d’affaires sont les siennes : prix, personnage, textes légaux, dépenses (dont un nouveau projet Supabase).
 - Avant toute action difficile à défaire (base de données en production, tables du compte, DNS, suppression), explique ce que tu vas faire et attends son accord.
 
 ## Famille d’apps : L’Établi
