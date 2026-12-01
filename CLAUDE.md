@@ -6,7 +6,7 @@ Lis le README avant tout changement important.
 
 ## Particularités de ce dépôt
 
-- **État : projet tout juste créé (1er décembre 2026).** Domaine `laccord.ai` acheté dans Cloudflare (site à `laccord.ai`, app à `app.laccord.ai`). Projet Supabase « L’Accord » créé (`lbrfsyhcypjguvmsiuzy`, Canada, vide). Pas encore de client OAuth ni de site. Voir « Mise en ligne » et « À faire » dans le README.
+- **État : projet tout juste créé (1er décembre 2026).** Domaine `laccord.ai` acheté dans Cloudflare (site à `laccord.ai`, app à `app.laccord.ai`). Projet Supabase « L’Accord » créé (`lbrfsyhcypjguvmsiuzy`, Canada, vide). Relié au compte commun (client OAuth « L’Accord » `ec478648-…`, Custom OIDC). Pas encore de site. Voir « Mise en ligne » et « À faire » dans le README.
 - **L’app** est dans `app/` (app web pour le téléphone, sans compilation). Essai sur l’ordinateur : `npx http-server app -p 5182 -c-1`.
 - **Le site** (laccord.ai) ira dans `site/` (gabarit commun des sites de L’Établi). **L’app** se publiera à `app.laccord.ai` : `npx wrangler deploy -c wrangler.app.jsonc` (seulement avec l’accord de Francois).
 - **Base de données** : projet Supabase « L’Accord » (`lbrfsyhcypjguvmsiuzy`, Canada, organisation Vortex). Réglages publics dans `app/config.js`. Structure à venir dans `supabase/schema.sql`; garde ce fichier à jour quand tu changes la base.
