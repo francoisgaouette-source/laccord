@@ -35,13 +35,13 @@ npx http-server app -p 5182 -c-1
 
 1. ~~Acheter le domaine `laccord.ai`~~ : fait par Francois dans Cloudflare (1er décembre 2026).
 2. ~~Créer le projet Supabase « L’Accord »~~ : fait (`lbrfsyhcypjguvmsiuzy`, Canada, 10 $ US/mois, 1er décembre 2026).
-3. ~~Inscrire l’app dans le compte commun~~ : fait le 1er décembre 2026. Client OAuth « L’Accord » (`ec478648-fea1-4275-8ea7-9d710cc3f7e9`, public, créé par l’écran Authentication > OAuth Apps), retours `https://app.laccord.ai/` et `http://localhost:5182/`; rangée `laccord` dans la table `apps` (**cachée** : `active = false` jusqu’au lancement; rôle et ton de Martin à compléter).
+3. ~~Inscrire l’app dans le compte commun~~ : fait le 1er décembre 2026. Client OAuth « L’Accord » (`ec478648-fea1-4275-8ea7-9d710cc3f7e9`, public, créé par l’écran Authentication > OAuth Apps), retours `https://app.laccord.ai/` et `http://localhost:5182/`; rangée `laccord` dans la table `apps` (**cachée** : `active = false` jusqu’au lancement; rôle et ton de Martin inscrits).
 4. ~~Third-Party Auth > Custom OIDC~~ : fait (émetteur `https://wwakxuzuhmdmweluafiz.supabase.co/auth/v1`).
 5. Bâtir le site et l’app, puis publier; mettre alors `active = true` dans la table `apps`.
 
 ## À faire
 
-- Décisions de Francois : prix, ton de Martin (tutoie ou vouvoie, rôle en une phrase), faire valider la valeur légale des signatures et du journal par un juriste.
+- Décisions de Francois : prix, faire valider la valeur légale des signatures et du journal par un juriste.
 - Valider auprès d’entrepreneurs la vedette du lancement : l’approbation rapide d’un extra (voir l’analyse des concurrents).
 - Confirmer les noms d’apps du brief : « L’Échange » y sert aux prêts d’objets, alors que les prêts sont dans **La Remise** (L’Échange = soirées de sport de raquette); « On s’arrange » n’est pas dans la liste officielle des apps.
 - Concevoir la base : demandes, versions de documents (avec empreinte), destinataires et leurs liens, réponses, journal en ajout seulement.
